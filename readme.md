@@ -36,7 +36,8 @@ streamlit run app.py
 
 ## Project Screenshot
 
-Add your application screenshot here.
+![Movie Review Sentiment Analyzer](screenshot/app_screenshot.png)
+
 
 ## What I Learned
 
